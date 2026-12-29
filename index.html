@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Siri Sankepally · Business & Data Analyst</title>
+<meta name="description" content="Siri Sankepally is a business and data analyst in Pune, India. Case studies in fraud analytics, churn modelling, GenAI, hiring KPIs and market research.">
+<meta property="og:title" content="Siri Sankepally · Business & Data Analyst">
+<meta property="og:description" content="Selected analytics work: fraud detection on 1.85M transactions, churn prediction, a live Llama 3.1 finance assistant and more.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='12' fill='%2314213D'/><text x='50%' y='57%' text-anchor='middle' dominant-baseline='middle' font-family='Georgia' font-style='italic' font-size='34' fill='%23F6F3EC'>s</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F6F3EC; --paper2:#EFEAE0; --ink:#14213D; --navy:#1F3864; --muted:#6B6A65; --rule:#D9D3C6;
+  --accent:#D9480F; --accent-soft:#F3D9CB; --sage:#5E7D6A;
+  --serif:"Fraunces",Georgia,"Times New Roman",serif; --sans:Inter,"Segoe UI",system-ui,sans-serif; --mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:100;opacity:.35;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.08 0 0 0 0 0.13 0 0 0 0 0.24 0 0 0 .05 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+a{color:inherit}
+::selection{background:var(--accent);color:var(--paper)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+.mono{font-family:var(--mono);font-size:.78rem;letter-spacing:.02em}
+.label{font-family:var(--mono);font-size:.74rem;text-transform:uppercase;letter-spacing:.12em;color:var(--muted)}
+
+/* top bar */
+header{position:sticky;top:0;z-index:50;background:rgba(246,243,236,.86);backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .3s}
+header.lined{border-color:var(--rule)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{font-family:var(--serif);font-size:1.15rem;font-weight:500;text-decoration:none;letter-spacing:-.01em}
+.brand i{color:var(--accent);font-style:normal}
+nav{display:flex;gap:28px;align-items:center}
+nav a{text-decoration:none;font-size:.9rem;color:var(--muted);transition:color .2s}
+nav a:hover{color:var(--ink)}
+.clock{font-family:var(--mono);font-size:.75rem;color:var(--muted);display:flex;align-items:center;gap:8px}
+.clock::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--sage)}
+
+/* hero */
+.hero{padding:88px 0 70px;display:grid;grid-template-columns:1.25fr 1fr;gap:64px;align-items:end}
+.hero h1{font-family:var(--serif);font-weight:350;font-size:clamp(2.8rem,6.4vw,5.6rem);line-height:.98;letter-spacing:-.035em;font-variation-settings:"opsz" 144}
+.hero h1 em{font-style:italic;color:var(--navy)}
+.hero h1 .u{position:relative;white-space:nowrap}
+.hero h1 .u svg{position:absolute;left:-2%;bottom:-.12em;width:104%;height:.32em;overflow:visible}
+.hero h1 .u path{fill:none;stroke:var(--accent);stroke-width:3;stroke-linecap:round;stroke-dasharray:520;stroke-dashoffset:520;animation:draw 1.4s .9s cubic-bezier(.6,0,.2,1) forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.intro{margin-top:30px;max-width:540px;font-size:1.08rem;color:#3c4458}
+.intro b{font-weight:600;color:var(--ink)}
+.hero-links{display:flex;gap:22px;margin-top:30px;flex-wrap:wrap}
+.lnk{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:500;font-size:.95rem;padding-bottom:3px;border-bottom:1.5px solid var(--ink);transition:gap .25s,color .2s,border-color .2s}
+.lnk:hover{gap:13px;color:var(--accent);border-color:var(--accent)}
+.lnk.soft{border-color:var(--rule);color:var(--muted)}
+.lnk.soft:hover{color:var(--accent);border-color:var(--accent)}
+
+/* ledger card */
+.ledger{background:#FBF9F4;border:1px solid var(--rule);border-radius:4px;padding:22px 24px 10px;box-shadow:0 1px 0 var(--rule),0 22px 40px -30px rgba(20,33,61,.35);transform:rotate(.6deg)}
+.ledger-h{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px dashed var(--rule);padding-bottom:12px;margin-bottom:6px}
+.ledger-h b{font-family:var(--serif);font-weight:500;font-size:1.05rem}
+.row{display:grid;grid-template-columns:1fr 92px 70px;align-items:center;gap:14px;padding:11px 0;border-bottom:1px solid #ECE6DA}
+.row:last-child{border:0}
+.row span{font-size:.86rem;color:#3c4458}
+.row .track{height:6px;background:#ECE6DA;border-radius:3px;overflow:hidden}
+.row .track i{display:block;height:100%;width:0;background:var(--navy);border-radius:3px;transition:width 1.3s cubic-bezier(.2,.8,.2,1)}
+.row.hot .track i{background:var(--accent)}
+.row b{font-family:var(--mono);font-weight:500;font-size:.92rem;text-align:right}
+
+/* marquee */
+.marquee{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);overflow:hidden;padding:16px 0;background:var(--paper2)}
+.mq{display:flex;gap:46px;width:max-content;animation:mq 38s linear infinite;font-family:var(--serif);font-size:1.35rem;font-style:italic;color:var(--navy)}
+.mq span{display:flex;align-items:center;gap:46px;white-space:nowrap}
+.mq span::after{content:"✳";font-style:normal;color:var(--accent);font-size:.9rem}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* section heads */
+section{padding:110px 0 30px}
+.shead{display:grid;grid-template-columns:200px 1fr;gap:32px;margin-bottom:56px;align-items:baseline}
+.shead h2{font-family:var(--serif);font-weight:350;font-size:clamp(2.1rem,4vw,3.3rem);letter-spacing:-.025em;line-height:1.05}
+.shead h2 em{color:var(--navy)}
+.shead p{color:var(--muted);max-width:560px;margin-top:12px}
+
+/* index list */
+.index{border-top:1px solid var(--ink);margin-bottom:90px}
+.index a{display:grid;grid-template-columns:60px 1fr 220px 30px;gap:20px;align-items:center;padding:18px 4px;border-bottom:1px solid var(--rule);text-decoration:none;transition:background .25s,padding .25s}
+.index a:hover{background:var(--paper2);padding-left:14px}
+.index .n{font-family:var(--mono);font-size:.8rem;color:var(--muted)}
+.index .t{font-family:var(--serif);font-size:1.35rem;letter-spacing:-.01em}
+.index .k{font-size:.85rem;color:var(--muted)}
+.index .ar{font-size:1.1rem;color:var(--accent);opacity:0;transform:translateX(-8px);transition:.25s}
+.index a:hover .ar{opacity:1;transform:none}
+
+/* case study */
+.case{display:grid;grid-template-columns:1fr 1.08fr;gap:64px;padding:64px 0;border-top:1px solid var(--rule);align-items:start}
+.case:nth-of-type(even) .viz{order:-1}
+.case .no{font-family:var(--mono);font-size:.8rem;color:var(--accent);margin-bottom:14px;display:flex;gap:12px}
+.case .no span{color:var(--muted)}
+.case h3{font-family:var(--serif);font-weight:400;font-size:clamp(1.8rem,3vw,2.5rem);letter-spacing:-.02em;line-height:1.08;margin-bottom:16px}
+.case .lede{color:#3c4458;margin-bottom:24px;font-size:1.03rem}
+.pao{display:grid;gap:14px;margin-bottom:24px}
+.pao div{display:grid;grid-template-columns:96px 1fr;gap:14px;font-size:.94rem;color:#3c4458}
+.pao dt{font-family:var(--mono);font-size:.72rem;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);padding-top:3px}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{font-family:var(--mono);font-size:.72rem;padding:4px 10px;border:1px solid var(--rule);border-radius:99px;color:var(--muted)}
+.case .lnk{margin-top:22px}
+
+.viz{background:#FBF9F4;border:1px solid var(--rule);border-radius:4px;padding:26px;position:relative}
+.viz .cap{display:flex;justify-content:space-between;margin-bottom:18px}
+.viz svg{width:100%;height:auto;display:block;overflow:visible}
+.viz .note{margin-top:14px;font-size:.75rem;color:var(--muted);font-family:var(--mono)}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--rule);margin-top:22px}
+.kpis div{padding:16px 12px 4px 0}
+.kpis div+div{padding-left:16px;border-left:1px solid var(--rule)}
+.kpis b{display:block;font-family:var(--serif);font-size:1.9rem;font-weight:400;letter-spacing:-.02em;line-height:1.05}
+.kpis small{font-size:.78rem;color:var(--muted)}
+.ink-line{fill:none;stroke:var(--navy);stroke-width:2.4;stroke-linecap:round}
+.draw{stroke-dasharray:var(--len,1200);stroke-dashoffset:var(--len,1200);transition:stroke-dashoffset 1.8s cubic-bezier(.6,0,.2,1)}
+.in .draw{stroke-dashoffset:0}
+.fadein{opacity:0;transition:opacity .8s ease .9s}
+.in .fadein{opacity:1}
+.grow{transform-box:fill-box;transform-origin:left;transform:scaleX(0);transition:transform 1.3s cubic-bezier(.2,.8,.2,1)}
+.growy{transform-box:fill-box;transform-origin:bottom;transform:scaleY(0);transition:transform 1.1s cubic-bezier(.2,.8,.2,1)}
+.in .grow{transform:scaleX(1)}.in .growy{transform:scaleY(1)}
+svg text{font-family:var(--mono);font-size:11px;fill:var(--muted)}
+svg .big{font-family:var(--serif);font-size:30px;fill:var(--ink)}
+svg .mid{font-family:var(--sans);font-size:12px;fill:var(--ink);font-weight:500}
+
+/* chat sketch */
+.chat{display:grid;gap:12px}
+.msg{max-width:80%;padding:11px 15px;border-radius:14px;font-size:.88rem;opacity:0;transform:translateY(10px);transition:.6s}
+.in .msg{opacity:1;transform:none}
+.msg.me{justify-self:end;background:var(--navy);color:#F6F3EC;border-bottom-right-radius:4px}
+.msg.ai{background:var(--paper2);border-bottom-left-radius:4px}
+.msg.ai .mini{display:grid;gap:6px;margin-top:10px}
+.mini div{display:grid;grid-template-columns:86px 1fr 56px;gap:8px;align-items:center;font-size:.75rem;color:var(--muted)}
+.mini i{height:6px;border-radius:3px;background:var(--navy);display:block}
+.mini i.a{background:var(--accent)}
+.typing{display:inline-flex;gap:4px}.typing i{width:6px;height:6px;border-radius:50%;background:var(--muted);animation:bl 1.2s infinite}
+.typing i:nth-child(2){animation-delay:.2s}.typing i:nth-child(3){animation-delay:.4s}
+@keyframes bl{50%{opacity:.25}}
+
+/* also */
+.also{display:grid;grid-template-columns:repeat(2,1fr);gap:0;border-top:1px solid var(--rule);margin-top:20px}
+.also div{padding:26px 26px 26px 0}
+.also div+div{padding-left:26px;border-left:1px solid var(--rule)}
+.also h4{font-family:var(--serif);font-weight:400;font-size:1.35rem;margin:8px 0 8px}
+.also p{color:#3c4458;font-size:.94rem}
+
+/* experience */
+.xp{border-top:1px solid var(--ink)}
+.xp-row{display:grid;grid-template-columns:200px 1fr 1.3fr;gap:32px;padding:30px 0;border-bottom:1px solid var(--rule)}
+.xp-row .when{font-family:var(--mono);font-size:.8rem;color:var(--muted);padding-top:6px}
+.xp-row h4{font-family:var(--serif);font-weight:400;font-size:1.5rem;letter-spacing:-.01em;line-height:1.15}
+.xp-row .co{color:var(--muted);font-size:.9rem;margin-top:4px}
+.xp-row ul{list-style:none;display:grid;gap:8px;color:#3c4458;font-size:.94rem}
+.xp-row li{padding-left:18px;position:relative}
+.xp-row li::before{content:"";position:absolute;left:0;top:.72em;width:8px;height:1.5px;background:var(--accent)}
+
+/* toolkit */
+.tk{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--ink)}
+.tk div{padding:28px 28px 28px 0}
+.tk div+div{padding-left:28px;border-left:1px solid var(--rule)}
+.tk h4{font-family:var(--mono);font-weight:500;font-size:.74rem;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin-bottom:16px}
+.tk ul{list-style:none;display:grid;gap:9px;font-size:1.02rem}
+.tk li{display:flex;justify-content:space-between;border-bottom:1px dotted var(--rule);padding-bottom:7px}
+.tk li small{font-family:var(--mono);font-size:.72rem;color:var(--muted)}
+
+.split{display:grid;grid-template-columns:1fr 1fr;gap:64px}
+.creds{list-style:none;border-top:1px solid var(--ink)}
+.creds li{display:flex;justify-content:space-between;gap:20px;padding:14px 0;border-bottom:1px solid var(--rule);font-size:.97rem}
+.creds li span{font-family:var(--mono);font-size:.74rem;color:var(--muted);white-space:nowrap;padding-top:3px}
+.about p{font-family:var(--serif);font-size:1.45rem;line-height:1.45;font-weight:300;letter-spacing:-.01em;margin-bottom:22px}
+.about p em{color:var(--navy)}
+
+/* contact */
+.contact{padding:130px 0 60px;text-align:left}
+.contact .big{display:inline-block;font-family:var(--serif);font-weight:350;font-size:clamp(2rem,6.2vw,5.4rem);letter-spacing:-.035em;line-height:1;text-decoration:none;border-bottom:3px solid var(--ink);padding-bottom:6px;transition:color .25s,border-color .25s;word-break:break-word}
+.contact .big:hover{color:var(--accent);border-color:var(--accent)}
+footer{border-top:1px solid var(--rule);padding:26px 0 40px;display:flex;justify-content:space-between;color:var(--muted);font-size:.85rem;flex-wrap:wrap;gap:12px}
+
+.rv{opacity:0;transform:translateY(24px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+
+@media(max-width:920px){
+  nav a{display:none} .hero,.case,.split{grid-template-columns:1fr;gap:40px}
+  .case:nth-of-type(even) .viz{order:0}
+  .shead{grid-template-columns:1fr;gap:6px}
+  .index a{grid-template-columns:44px 1fr 24px}.index .k{display:none}
+  .xp-row{grid-template-columns:1fr;gap:10px}
+  .tk,.also{grid-template-columns:1fr}.tk div+div,.also div+div{padding-left:0;border-left:0;border-top:1px solid var(--rule)}
+  .ledger{transform:none}
+  .wrap{padding:0 20px}
+  .pao div{grid-template-columns:1fr;gap:2px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}.rv,.msg,.fadein{opacity:1;transform:none}.draw{stroke-dashoffset:0}.grow,.growy{transform:none}}
+</style>
+</head>
+<body>
+
+<header id="top"><div class="wrap bar">
+  <a href="#" class="brand">Siri Sankepally<i>.</i></a>
+  <nav><a href="#work">Work</a><a href="#experience">Experience</a><a href="#toolkit">Toolkit</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  <span class="clock" id="clock">Pune</span>
+</div></header>
+
+<main>
+<div class="wrap hero">
+  <div>
+    <p class="label rv">Business & Data Analyst · Pune, India</p>
+    <h1 class="rv">Finding the <em>story</em> in the numbers, and making it <span class="u">useful<svg viewBox="0 0 200 20" preserveAspectRatio="none"><path d="M2 14 C 40 4, 90 18, 130 9 S 185 6, 198 12"/></svg></span>.</h1>
+    <p class="intro rv">I'm Siri, a Business Analytics graduate from FLAME University. I've spent the last 1.7 years building <b>KPI dashboards</b>, scoring <b>fraud risk</b>, modelling <b>churn</b> and turning <b>market research</b> into recommendations that founders and business teams actually use.</p>
+    <div class="hero-links rv">
+      <a class="lnk" href="#work">See the work <span>&darr;</span></a>
+      <a class="lnk soft" href="https://www.linkedin.com/in/siri-sankepally-b204a7248/" target="_blank" rel="noopener">LinkedIn &nearr;</a>
+      <a class="lnk soft" href="mailto:sirisankepally02@gmail.com">Email &nearr;</a>
+    </div>
+  </div>
+  <div class="ledger rv" id="ledger">
+    <div class="ledger-h"><b>By the numbers</b><span class="mono" style="color:var(--muted)">2023 - 2026</span></div>
+    <div class="row"><span>Card transactions risk-scored</span><div class="track"><i data-w="100"></i></div><b data-c="1.85" data-d="2" data-s="M">0</b></div>
+    <div class="row"><span>Churn model accuracy</span><div class="track"><i data-w="97"></i></div><b data-c="97" data-s="%">0</b></div>
+    <div class="row hot"><span>Fraud precision after SMOTE</span><div class="track"><i data-w="88"></i></div><b data-c="88" data-s="%">0</b></div>
+    <div class="row"><span>Policy articles mined</span><div class="track"><i data-w="80"></i></div><b data-c="1200" data-s="+">0</b></div>
+    <div class="row"><span>Creator pipeline growth</span><div class="track"><i data-w="30"></i></div><b data-c="30" data-p="+" data-s="%">0</b></div>
+    <div class="row"><span>Time-to-hire reduced</span><div class="track"><i data-w="15"></i></div><b data-c="15" data-p="-" data-s="%">0</b></div>
+  </div>
+</div>
+
+<div class="marquee" aria-hidden="true"><div class="mq">
+  <span>SQL</span><span>Python</span><span>Power BI</span><span>Tableau</span><span>Advanced Excel</span><span>Scikit-learn</span><span>HubSpot CRM</span><span>Snowflake</span><span>Llama 3.1</span><span>Workday HCM</span>
+  <span>SQL</span><span>Python</span><span>Power BI</span><span>Tableau</span><span>Advanced Excel</span><span>Scikit-learn</span><span>HubSpot CRM</span><span>Snowflake</span><span>Llama 3.1</span><span>Workday HCM</span>
+</div></div>
+
+<section id="work"><div class="wrap">
+  <div class="shead rv"><p class="label">01 / Selected work</p><div><h2>Seven pieces of work, <em>each with a number</em> behind it.</h2><p>Personal projects and work from my roles. Every number here comes from the real project.</p></div></div>
+
+  <div class="index rv">
+    <a href="#c1"><span class="n">01</span><span class="t">SpendGuard: fraud detection engine</span><span class="k">Risk scoring · Python</span><span class="ar">&rarr;</span></a>
+    <a href="#c2"><span class="n">02</span><span class="t">Credit card fraud detection</span><span class="k">Machine learning</span><span class="ar">&rarr;</span></a>
+    <a href="#c3"><span class="n">03</span><span class="t">Telecom customer churn prediction</span><span class="k">Classification</span><span class="ar">&rarr;</span></a>
+    <a href="#c4"><span class="n">04</span><span class="t">AI-powered smart spending assistant</span><span class="k">Generative AI · Live</span><span class="ar">&rarr;</span></a>
+    <a href="#c5"><span class="n">05</span><span class="t">Hiring KPI dashboards at Rizzle AI</span><span class="k">Power BI · HR analytics</span><span class="ar">&rarr;</span></a>
+    <a href="#c6"><span class="n">06</span><span class="t">Tracking legislation across 8 states</span><span class="k">Python · Tableau</span><span class="ar">&rarr;</span></a>
+    <a href="#c7"><span class="n">07</span><span class="t">Competitive landscape and growth</span><span class="k">Market research · GTM</span><span class="ar">&rarr;</span></a>
+  </div>
+
+  <!-- 01 -->
+  <article class="case" id="c1">
+    <div class="rv">
+      <p class="no">01 <span>Personal project · Fraud analytics</span></p>
+      <h3>SpendGuard: a fraud detection engine for 1.85M transactions</h3>
+      <p class="lede">An end-to-end pipeline that takes raw card transactions and decides which ones deserve a second look.</p>
+      <dl class="pao">
+        <div><dt>Problem</dt><dd>Most transactions are fine. The hard part is ranking the few that aren't without drowning reviewers in false alarms.</dd></div>
+        <div><dt>Approach</dt><dd>Built features from amount z-scores, geographic distance and category spend, then combined rule-based flags into a weighted risk score that sorts every transaction into a tier.</dd></div>
+        <div><dt>Result</dt><dd>78% precision in the high-risk tier, surfaced through a 5-tab dashboard: overview, risk tiers, categories, hourly trends and live alerts.</dd></div>
+      </dl>
+      <div class="tags"><span>Python</span><span>Pandas</span><span>NumPy</span><span>Feature engineering</span><span>Risk scoring</span></div>
+    </div>
+    <div class="viz rv">
+      <div class="cap"><span class="label">The pipeline</span><span class="label">~1.85M rows</span></div>
+      <svg viewBox="0 0 520 250" role="img" aria-label="SpendGuard pipeline and 78 percent precision gauge">
+        <path class="ink-line draw" style="--len:640" d="M40 60 H480"/>
+        <g class="fadein">
+          <circle cx="40" cy="60" r="7" fill="#FBF9F4" stroke="#1F3864" stroke-width="2"/><text x="40" y="34" text-anchor="middle">generate</text>
+          <circle cx="128" cy="60" r="7" fill="#FBF9F4" stroke="#1F3864" stroke-width="2"/><text x="128" y="34" text-anchor="middle">clean</text>
+          <circle cx="216" cy="60" r="7" fill="#FBF9F4" stroke="#1F3864" stroke-width="2"/><text x="216" y="34" text-anchor="middle">features</text>
+          <circle cx="304" cy="60" r="7" fill="#FBF9F4" stroke="#1F3864" stroke-width="2"/><text x="304" y="34" text-anchor="middle">score</text>
+          <circle cx="392" cy="60" r="7" fill="#FBF9F4" stroke="#1F3864" stroke-width="2"/><text x="392" y="34" text-anchor="middle">classify</text>
+          <circle cx="480" cy="60" r="9" fill="#D9480F"/><text x="480" y="34" text-anchor="middle" style="fill:#D9480F">alert</text>
+          <text x="128" y="88" text-anchor="middle">z-score</text><text x="216" y="88" text-anchor="middle">distance</text><text x="304" y="88" text-anchor="middle">weights</text><text x="392" y="88" text-anchor="middle">low/med/high</text>
+        </g>
+        <path d="M150 230 A110 110 0 0 1 370 230" fill="none" stroke="#ECE6DA" stroke-width="18" stroke-linecap="round"/>
+        <path style="stroke-dasharray:346;stroke-dashoffset:346;transition:stroke-dashoffset 1.8s cubic-bezier(.6,0,.2,1) .3s" d="M150 230 A110 110 0 0 1 370 230" fill="none" stroke="#1F3864" stroke-width="18" stroke-linecap="round" pathLength="346" data-gauge="78"/>
+        <text x="260" y="212" text-anchor="middle" class="big" id="g1">78%</text>
+        <text x="260" y="236" text-anchor="middle">precision · high-risk tier</text>
+      </svg>
+      <div class="kpis"><div><b>1.85M</b><small>transactions</small></div><div><b>78%</b><small>high-tier precision</small></div><div><b>5</b><small>dashboard views</small></div></div>
+    </div>
+  </article>
+
+  <!-- 02 -->
+  <article class="case" id="c2">
+    <div class="rv">
+      <p class="no">02 <span>Personal project · Machine learning</span></p>
+      <h3>Credit card fraud detection on a heavily imbalanced dataset</h3>
+      <p class="lede">When fraud is a tiny share of the data, a model can look accurate while catching almost nothing.</p>
+      <dl class="pao">
+        <div><dt>Problem</dt><dd>284K+ transactions with very few fraud cases, so a naive model learns to say "not fraud" every time.</dd></div>
+        <div><dt>Approach</dt><dd>Rebalanced the training data with SMOTE and trained Random Forest models to recognise the minority class properly.</dd></div>
+        <div><dt>Result</dt><dd>Fraud detection precision rose from 72% to 88%, so far fewer good customers get flagged.</dd></div>
+      </dl>
+      <div class="tags"><span>Python</span><span>Scikit-learn</span><span>Random Forest</span><span>SMOTE</span></div>
+    </div>
+    <div class="viz rv">
+      <div class="cap"><span class="label">Precision, before vs after</span><span class="label">284K+ rows</span></div>
+      <svg viewBox="0 0 520 210" role="img" aria-label="Precision rose from 72 to 88 percent">
+        <line x1="120" y1="20" x2="120" y2="170" stroke="#D9D3C6"/>
+        <g stroke="#ECE6DA" stroke-dasharray="3 4"><line x1="220" y1="20" x2="220" y2="170"/><line x1="320" y1="20" x2="320" y2="170"/><line x1="420" y1="20" x2="420" y2="170"/></g>
+        <text x="120" y="190" text-anchor="middle">0%</text><text x="220" y="190" text-anchor="middle">25%</text><text x="320" y="190" text-anchor="middle">50%</text><text x="420" y="190" text-anchor="middle">75%</text><text x="520" y="190" text-anchor="end">100%</text>
+        <text x="110" y="62" text-anchor="end" class="mid">Baseline</text>
+        <rect class="grow" x="120" y="44" width="288" height="30" fill="#B9B3A7"/>
+        <text x="416" y="64" class="mid">72%</text>
+        <text x="110" y="128" text-anchor="end" class="mid">With SMOTE</text>
+        <rect class="grow" style="transition-delay:.35s" x="120" y="110" width="352" height="30" fill="#1F3864"/>
+        <text x="480" y="130" class="mid" style="fill:#D9480F">88%</text>
+        <g class="fadein"><text x="480" y="154" style="fill:#D9480F">+16 pts</text></g>
+        <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#D9480F"/></marker></defs>
+      </svg>
+      <div class="kpis"><div><b>284K+</b><small>transactions</small></div><div><b>72%</b><small>baseline precision</small></div><div><b>88%</b><small>final precision</small></div></div>
+    </div>
+  </article>
+
+  <!-- 03 -->
+  <article class="case" id="c3">
+    <div class="rv">
+      <p class="no">03 <span>Personal project · Classification</span></p>
+      <h3>Telecom churn: spotting customers before they leave</h3>
+      <p class="lede">Keeping a customer is cheaper than winning a new one, if you know who to call.</p>
+      <dl class="pao">
+        <div><dt>Problem</dt><dd>Retention teams can't call everyone. They need a ranked list of who is most likely to churn.</dd></div>
+        <div><dt>Approach</dt><dd>Trained a machine learning classifier on telecom customer data and evaluated it on accuracy and ranking quality (AUC-ROC).</dd></div>
+        <div><dt>Result</dt><dd>97% accuracy and 0.95 AUC-ROC, good enough to target at-risk customers for retention campaigns.</dd></div>
+      </dl>
+      <div class="tags"><span>Python</span><span>Scikit-learn</span><span>Classification</span><span>Model evaluation</span></div>
+    </div>
+    <div class="viz rv">
+      <div class="cap"><span class="label">ROC curve</span><span class="label">AUC 0.95</span></div>
+      <svg viewBox="0 0 520 300" role="img" aria-label="ROC curve with AUC 0.95 and 97 percent accuracy">
+        <rect x="50" y="20" width="250" height="250" fill="none" stroke="#D9D3C6"/>
+        <line x1="50" y1="270" x2="300" y2="20" stroke="#B9B3A7" stroke-dasharray="4 5"/>
+        <path id="rocA" class="fadein" fill="rgba(31,56,100,.09)" d=""/>
+        <path id="roc" class="ink-line draw" style="--len:520" d=""/>
+        <text x="175" y="292" text-anchor="middle">false positive rate</text>
+        <text x="30" y="145" text-anchor="middle" transform="rotate(-90 30 145)">true positive rate</text>
+        <text x="190" y="200" class="fadein" style="fill:#1F3864">AUC = 0.95</text>
+        <text x="215" y="232" class="fadein">random = 0.50</text>
+        <circle cx="420" cy="120" r="62" fill="none" stroke="#ECE6DA" stroke-width="14"/>
+        <circle cx="420" cy="120" r="62" fill="none" stroke="#D9480F" stroke-width="14" stroke-linecap="round" transform="rotate(-90 420 120)" pathLength="100" style="stroke-dasharray:100;stroke-dashoffset:100;transition:stroke-dashoffset 1.8s cubic-bezier(.6,0,.2,1) .3s" data-ring="97"/>
+        <text x="420" y="128" text-anchor="middle" class="big">97%</text>
+        <text x="420" y="214" text-anchor="middle">accuracy</text>
+      </svg>
+    </div>
+  </article>
+
+  <!-- 04 -->
+  <article class="case" id="c4">
+    <div class="rv">
+      <p class="no">04 <span>Personal project · Generative AI · Live</span></p>
+      <h3>A smart spending assistant you can actually talk to</h3>
+      <p class="lede">A personal finance assistant on Llama 3.1 that answers "what if" questions about your money.</p>
+      <dl class="pao">
+        <div><dt>Problem</dt><dd>Budgeting apps show you charts of the past. They rarely help you decide what to change next.</dd></div>
+        <div><dt>Approach</dt><dd>Built an assistant on Llama 3.1 that reads spending patterns, runs what-if simulations and suggests goal-based changes in plain language.</dd></div>
+        <div><dt>Result</dt><dd>Shipped and deployed live on Netlify, so anyone can try it.</dd></div>
+      </dl>
+      <div class="tags"><span>Llama 3.1</span><span>Generative AI</span><span>Personal finance</span><span>Netlify</span></div>
+      <a class="lnk" href="https://agent-69e7d729ffa292330ac93a7--spendingassistant.netlify.app/" target="_blank" rel="noopener">Try the live app &nearr;</a>
+    </div>
+    <div class="viz rv">
+      <div class="cap"><span class="label">How a conversation feels</span><span class="label">sketch</span></div>
+      <div class="chat">
+        <div class="msg me" style="transition-delay:.2s">What if I cut food delivery in half?</div>
+        <div class="msg ai" style="transition-delay:.9s">Here's what changes over the next few months:
+          <div class="mini">
+            <div>Food delivery<i style="width:50%"></i>halved</div>
+            <div>Savings goal<i class="a" style="width:78%"></i>sooner</div>
+            <div>Other spend<i style="width:92%"></i>same</div>
+          </div>
+        </div>
+        <div class="msg me" style="transition-delay:1.6s">And if I also set a goal for a trip?</div>
+        <div class="msg ai" style="transition-delay:2.3s"><span class="typing"><i></i><i></i><i></i></span></div>
+      </div>
+      <p class="note">An illustration of the kind of question it answers. Try the live app for the real thing.</p>
+    </div>
+  </article>
+
+  <!-- 05 -->
+  <article class="case" id="c5">
+    <div class="rv">
+      <p class="no">05 <span>Work · Rizzle AI · Hyderabad</span></p>
+      <h3>Hiring KPI dashboards that cut time-to-hire by 15%</h3>
+      <p class="lede">Turning recruiting data from Workday HCM into dashboards that department heads could act on.</p>
+      <dl class="pao">
+        <div><dt>Problem</dt><dd>Hiring data sat in the HR system, so no one could see where candidates were getting stuck.</dd></div>
+        <div><dt>Approach</dt><dd>Built Power BI dashboards tracking 10+ hiring KPIs and benchmarked hiring practices across 6 peer companies in Excel.</dd></div>
+        <div><dt>Result</dt><dd>Time-to-hire fell by 15%, offer acceptance improved, and the benchmarks informed new job descriptions and a workforce strategy.</dd></div>
+      </dl>
+      <div class="tags"><span>Power BI</span><span>Workday HCM</span><span>Excel</span><span>KPI design</span></div>
+    </div>
+    <div class="viz rv">
+      <div class="cap"><span class="label">Time-to-hire, indexed</span><span class="label">before = 100</span></div>
+      <svg viewBox="0 0 520 230" role="img" aria-label="Time to hire indexed from 100 down to 85">
+        <line x1="40" y1="190" x2="500" y2="190" stroke="#D9D3C6"/>
+        <rect class="growy" x="110" y="40" width="110" height="150" fill="#B9B3A7"/>
+        <rect class="growy" style="transition-delay:.3s" x="300" y="62.5" width="110" height="127.5" fill="#1F3864"/>
+        <text x="165" y="30" text-anchor="middle" class="mid">100</text>
+        <text x="355" y="52" text-anchor="middle" class="mid" style="fill:#D9480F">85</text>
+        <text x="165" y="210" text-anchor="middle">before dashboards</text><text x="355" y="210" text-anchor="middle">after</text>
+        <g class="fadein"><line x1="220" y1="40" x2="300" y2="62" stroke="#D9480F" stroke-dasharray="3 4"/><text x="260" y="38" text-anchor="middle" style="fill:#D9480F">-15%</text></g>
+      </svg>
+      <div class="kpis"><div><b>10+</b><small>hiring KPIs tracked</small></div><div><b>-15%</b><small>time-to-hire</small></div><div><b>6</b><small>peers benchmarked</small></div></div>
+    </div>
+  </article>
+
+  <!-- 06 -->
+  <article class="case" id="c6">
+    <div class="rv">
+      <p class="no">06 <span>Work · PRS Legislative Research · Pune</span></p>
+      <h3>Reading 1,200+ articles so policy researchers didn't have to</h3>
+      <p class="lede">Text and trend analysis on state legislation, built for researchers writing reports.</p>
+      <dl class="pao">
+        <div><dt>Problem</dt><dd>Legislative activity across states was spread over hundreds of news articles and policy documents.</dd></div>
+        <div><dt>Approach</dt><dd>Mined 1,200+ articles and 75+ policy documents across 8 Indian states with Python (Pandas), cleaned the data and tracked trends over time.</dd></div>
+        <div><dt>Result</dt><dd>Interactive stakeholder reports in Python and Tableau that lifted report engagement by 30%.</dd></div>
+      </dl>
+      <div class="tags"><span>Python</span><span>Pandas</span><span>Tableau</span><span>Text analysis</span></div>
+    </div>
+    <div class="viz rv">
+      <div class="cap"><span class="label">The corpus</span><span class="label">1 dot = 10 articles</span></div>
+      <svg viewBox="0 0 520 210" id="dots" role="img" aria-label="120 dots representing 1,200 articles and 8 states highlighted out of 28"></svg>
+      <div class="kpis"><div><b>1,200+</b><small>articles mined</small></div><div><b>75+</b><small>policy documents</small></div><div><b>+30%</b><small>report engagement</small></div></div>
+    </div>
+  </article>
+
+  <!-- 07 -->
+  <article class="case" id="c7">
+    <div class="rv">
+      <p class="no">07 <span>Work · Edmyst, Gurugram · The Curator Co, Mumbai</span></p>
+      <h3>Mapping the market, then growing in the gaps</h3>
+      <p class="lede">Two roles, one habit: look at the whole landscape before deciding where to push.</p>
+      <dl class="pao">
+        <div><dt>Edmyst</dt><dd>Benchmarked 10+ learning and development firms, found whitespace that shaped positioning and go-to-market, wrote 50+ data-backed proposals and ran weekly revenue KPI reports in HubSpot.</dd></div>
+        <div><dt>Curator Co</dt><dd>Onboarded 10+ influencers in 2 weeks and grew the creator pipeline by 30%, then turned creator surveys and interviews into product recommendations for the founders.</dd></div>
+      </dl>
+      <div class="tags"><span>Market research</span><span>HubSpot CRM</span><span>Excel</span><span>GTM strategy</span><span>User research</span></div>
+    </div>
+    <div class="viz rv">
+      <div class="cap"><span class="label">Positioning map</span><span class="label">schematic</span></div>
+      <svg viewBox="0 0 520 300" role="img" aria-label="Positioning map of 10 firms with a whitespace area">
+        <line x1="260" y1="20" x2="260" y2="280" stroke="#D9D3C6"/><line x1="30" y1="150" x2="490" y2="150" stroke="#D9D3C6"/>
+        <text x="260" y="14" text-anchor="middle">enterprise</text><text x="260" y="296" text-anchor="middle">individual learners</text>
+        <text x="34" y="142">generic content</text><text x="486" y="142" text-anchor="end">personalised</text>
+        <ellipse class="fadein" cx="392" cy="82" rx="78" ry="48" fill="rgba(217,72,15,.08)" stroke="#D9480F" stroke-dasharray="4 5"/>
+        <text class="fadein" x="392" y="86" text-anchor="middle" style="fill:#D9480F">whitespace</text>
+        <g id="firms"></g>
+      </svg>
+      <div class="kpis"><div><b>10+</b><small>firms benchmarked</small></div><div><b>50+</b><small>proposals written</small></div><div><b>+30%</b><small>creator pipeline</small></div></div>
+    </div>
+  </article>
+
+  <div class="also rv">
+    <div><p class="label">Also · Mastercard Advisors (Forage)</p><h4>Did the promotion work?</h4><p>Evaluated a promotion with test-versus-control analysis and wrote client-ready recommendations on its impact.</p></div>
+    <div><p class="label">Also · BCG GenAI (Forage)</p><h4>Asking a 10-K questions</h4><p>Extracted and analyzed financial data from company 10-K filings and built a rule-based chatbot that answers key financial questions.</p></div>
+  </div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <div class="shead rv"><p class="label">02 / Experience</p><div><h2>Four teams, <em>four different problems.</em></h2></div></div>
+  <div class="xp">
+    <div class="xp-row rv"><span class="when">Jun 2025 - Jan 2026</span><div><h4>Business Development Intern</h4><p class="co">Edmyst · Gurugram, Haryana</p></div>
+      <ul><li>Competitive research on 10+ learning and development firms that shaped positioning and go-to-market</li><li>50+ data-backed client proposals and pitch decks from CRM data</li><li>Weekly revenue KPI reports in HubSpot CRM and Excel to cut lead leakage</li></ul></div>
+    <div class="xp-row rv"><span class="when">May 2025 - Jul 2025</span><div><h4>Growth and Partnerships Intern</h4><p class="co">The Curator Co · Mumbai, Maharashtra</p></div>
+      <ul><li>Onboarded 10+ influencers in 2 weeks, growing the creator pipeline by 30%</li><li>Turned creator feedback into prioritized product recommendations</li></ul></div>
+    <div class="xp-row rv"><span class="when">Jun 2024 - Aug 2024</span><div><h4>HR Analytics Intern</h4><p class="co">Rizzle AI · Hyderabad, Telangana</p></div>
+      <ul><li>Power BI dashboards for 10+ hiring KPIs that cut time-to-hire by 15%</li><li>Hiring benchmark across 6 peer companies</li></ul></div>
+    <div class="xp-row rv"><span class="when">Jun 2023 - Dec 2023</span><div><h4>Data Analyst</h4><p class="co">PRS Legislative Research · Pune, Maharashtra</p></div>
+      <ul><li>Mined 1,200+ articles and 75+ policy documents across 8 states in Python</li><li>Tableau and Python reports that lifted engagement by 30%</li></ul></div>
+  </div>
+</div></section>
+
+<section id="toolkit"><div class="wrap">
+  <div class="shead rv"><p class="label">03 / Toolkit</p><div><h2>What I <em>work with.</em></h2></div></div>
+  <div class="tk rv">
+    <div><h4>Tools</h4><ul><li>SQL <small>querying</small></li><li>Python <small>pandas · numpy · sklearn</small></li><li>Power BI <small>dashboards</small></li><li>Tableau <small>visual reports</small></li><li>Advanced Excel <small>pivots · xlookup</small></li><li>Snowflake <small>snowpark ml</small></li><li>HubSpot CRM <small>pipelines</small></li><li>Workday HCM <small>hr data</small></li></ul></div>
+    <div><h4>Methods</h4><ul><li>KPI design and dashboards</li><li>Market and competitive research</li><li>Product analytics</li><li>User research</li><li>Requirements gathering</li><li>Go-to-market strategy</li><li>Data storytelling</li></ul></div>
+    <div><h4>How I work</h4><ul><li>Analytical thinking</li><li>Problem solving</li><li>Structured communication</li><li>Stakeholder management</li><li>Ownership</li><li>Collaboration</li><li>Attention to detail</li></ul></div>
+  </div>
+</div></section>
+
+<section id="about"><div class="wrap">
+  <div class="shead rv"><p class="label">04 / About</p><div><h2>A little <em>more about me.</em></h2></div></div>
+  <div class="split">
+    <div class="about rv">
+      <p>I studied <em>Business Analytics</em> with a minor in <em>Journalism</em> at FLAME University. That mix shows up in my work: I care as much about how a number is explained as how it is calculated.</p>
+      <p>I'm most interested in product analytics and strategy, working out what moves a metric and telling that story clearly to the people who decide.</p>
+    </div>
+    <div class="rv">
+      <p class="label" style="margin-bottom:14px">Education</p>
+      <ul class="creds" style="margin-bottom:40px"><li><div>BBA (Honours), Business Analytics · Minor in Journalism<br><small style="color:var(--muted)">FLAME University, Pune</small></div><span>2022 - 2026</span></li></ul>
+      <p class="label" style="margin-bottom:14px">Certifications</p>
+      <ul class="creds">
+        <li>Mastercard Advisors · BCG GenAI · Deloitte Data Analytics<span>Forage</span></li>
+        <li>Citi Investment Banking · Goldman Sachs Risk · Standard Chartered Credit Analyst<span>Forage</span></li>
+        <li>Career Essentials in Generative AI<span>Microsoft</span></li>
+        <li>Google AI Essentials<span>Google</span></li>
+        <li>Snowflake for Data Science: Snowpark ML<span>Snowflake</span></li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+  <p class="label rv" style="margin-bottom:22px">05 / Say hello</p>
+  <a class="big rv" href="mailto:sirisankepally02@gmail.com">sirisankepally02<br>@gmail.com</a>
+  <div class="hero-links rv" style="margin-top:36px"><a class="lnk" href="https://www.linkedin.com/in/siri-sankepally-b204a7248/" target="_blank" rel="noopener">LinkedIn &nearr;</a><a class="lnk soft" href="#top">Back to top &uarr;</a></div>
+</div></section>
+</main>
+
+<div class="wrap"><footer><span>Siri Sankepally · Pune, Maharashtra, India</span><span>Designed and built by hand, <span id="yr"></span></span></footer></div>
+
+<script>
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+$('#yr').textContent=new Date().getFullYear();
+
+// IST clock
+const ck=$('#clock');
+function tick(){ck.textContent='Pune · '+new Date().toLocaleTimeString('en-IN',{timeZone:'Asia/Kolkata',hour:'2-digit',minute:'2-digit'})+' IST'}
+tick();setInterval(tick,30000);
+
+addEventListener('scroll',()=>$('#top').classList.toggle('lined',scrollY>10),{passive:true});
+
+// ROC curve: y = 1-(1-x)^19 gives AUC = 19/20 = 0.95
+(function(){let d='',a='M50 270';for(let i=0;i<=60;i++){const x=i/60,y=1-Math.pow(1-x,19),px=50+x*250,py=270-y*250;d+=(i?'L':'M')+px.toFixed(1)+' '+py.toFixed(1);a+='L'+px.toFixed(1)+' '+py.toFixed(1)}
+$('#roc').setAttribute('d',d);$('#rocA').setAttribute('d',a+'L300 270Z')})();
+
+// dot matrix: 120 dots = 1,200 articles; 28 state squares, 8 covered
+(function(){const s=$('#dots'),ns='http://www.w3.org/2000/svg';let h='';
+for(let i=0;i<120;i++){const c=i%20,r=Math.floor(i/20);h+=`<circle cx="${14+c*13}" cy="${20+r*13}" r="4.2" fill="#1F3864" style="opacity:0;transition:opacity .4s ${(i*12)}ms" class="dt"/>`}
+h+=`<text x="14" y="112">1,200+ articles</text>`;
+const states=[1,4,9,12,15,20,23,26];
+for(let i=0;i<28;i++){const c=i%7,r=Math.floor(i/7),on=states.includes(i);h+=`<rect x="${330+c*26}" y="${12+r*26}" width="20" height="20" rx="3" fill="${on?'#D9480F':'#ECE6DA'}" style="opacity:0;transition:opacity .4s ${600+i*40}ms" class="dt"/>`}
+h+=`<text x="330" y="134">8 of 28 states covered</text>`;
+for(let i=0;i<75;i++){const c=i%25,r=Math.floor(i/25);h+=`<rect x="${14+c*13}" y="${150+r*12}" width="8" height="9" fill="#B9B3A7" style="opacity:0;transition:opacity .3s ${1200+i*10}ms" class="dt"/>`}
+h+=`<text x="14" y="204">75+ policy documents</text>`;
+s.innerHTML=h})();
+
+// positioning map firms (schematic)
+(function(){const pts=[[90,60],[150,90],[120,200],[200,230],[310,210],[350,250],[180,120],[90,250],[320,190],[220,60]];
+$('#firms').innerHTML=pts.map((p,i)=>`<circle cx="${p[0]}" cy="${p[1]}" r="7" fill="#1F3864" opacity=".78" style="transform-box:fill-box;transform-origin:center;transform:scale(0);transition:transform .5s cubic-bezier(.3,1.6,.5,1) ${i*80}ms" class="fm"/>`).join('')})();
+
+// counters
+function count(el){const t=+el.dataset.c,d=+(el.dataset.d||0),s=el.dataset.s||'',p=el.dataset.p||'';let st;
+  const f=ts=>{st=st||ts;const k=Math.min((ts-st)/1500,1),e=1-Math.pow(1-k,3),v=t*e;el.textContent=p+(d?v.toFixed(d):Math.round(v).toLocaleString('en-IN'))+s;if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target;el.classList.add('in');
+  el.querySelectorAll('[data-c]').forEach(count);
+  el.querySelectorAll('.track i').forEach((b,i)=>setTimeout(()=>b.style.width=b.dataset.w+'%',i*90));
+  el.querySelectorAll('[data-gauge]').forEach(g=>g.style.strokeDashoffset=346*(1-g.dataset.gauge/100));
+  el.querySelectorAll('[data-ring]').forEach(g=>g.style.strokeDashoffset=100-g.dataset.ring);
+  el.querySelectorAll('.dt').forEach(d=>d.style.opacity=1);
+  el.querySelectorAll('.fm').forEach(d=>d.style.transform='scale(1)');
+  io.unobserve(el)}),{threshold:.18});
+$$('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
