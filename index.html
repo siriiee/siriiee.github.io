@@ -7,12 +7,12 @@
 <meta name="description" content="Portfolio of Siri Sankepally, Business and Data Analyst. Projects in fraud analytics, churn prediction, generative AI, KPI dashboards and market research.">
 <meta property="og:title" content="Siri Sankepally | Business & Data Analyst">
 <meta property="og:description" content="Selected projects in fraud analytics, churn prediction, generative AI, KPI dashboards and market research.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='16' fill='%230A0A0A'/><text x='50%' y='55%' text-anchor='middle' dominant-baseline='middle' font-family='Arial' font-weight='600' font-size='26' fill='white'>SS</text></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='16' fill='%233B2418'/><text x='50%' y='55%' text-anchor='middle' dominant-baseline='middle' font-family='Arial' font-weight='600' font-size='26' fill='white'>SS</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#fff;--soft:#F7F7F8;--ink:#0A0A0A;--text:#3F3F46;--muted:#8A8A93;--line:#ECECEF;--navy:#1F3864;--accent:#C2410C;
+:root{--bg:#F6F0E6;--soft:#EFE6D8;--ink:#3B2418;--text:#5C4033;--muted:#9A8574;--line:#E4D8C6;--navy:#6B4226;--accent:#B5562F;
   --sans:Inter,"Segoe UI",system-ui,-apple-system,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
@@ -20,7 +20,7 @@ body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:15.
 a{color:inherit;text-decoration:none}
 .wrap{max-width:1080px;margin:0 auto;padding:0 28px}
 
-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.82);backdrop-filter:saturate(180%) blur(14px);border-bottom:1px solid transparent;transition:border-color .3s}
+header{position:sticky;top:0;z-index:50;background:rgba(246,240,230,.85);backdrop-filter:saturate(180%) blur(14px);border-bottom:1px solid transparent;transition:border-color .3s}
 header.lined{border-color:var(--line)}
 .bar{display:flex;align-items:center;justify-content:space-between;height:60px}
 .brand{display:flex;align-items:center;gap:10px;font-weight:600;font-size:.95rem;letter-spacing:-.01em}
@@ -35,9 +35,9 @@ nav a:hover{color:var(--ink);background:var(--soft)}
 .hero p{margin-top:24px;font-size:1.12rem;color:var(--text);max-width:600px;line-height:1.65}
 .btns{display:flex;gap:10px;margin-top:34px;flex-wrap:wrap}
 .btn{display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 18px;border-radius:10px;font-size:.9rem;font-weight:500;border:1px solid var(--line);transition:.2s}
-.btn:hover{border-color:#D4D4D8;background:var(--soft)}
+.btn:hover{border-color:#D6C6AF;background:var(--soft)}
 .btn.dark{background:var(--ink);color:#fff;border-color:var(--ink)}
-.btn.dark:hover{background:#27272A}
+.btn.dark:hover{background:#56362A}
 
 .stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:40px}
 .stats div{padding:28px 0 26px}
@@ -51,8 +51,8 @@ section{padding:90px 0 10px}
 .sh span{font-family:var(--mono);font-size:.75rem;color:var(--muted)}
 
 .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
-.card{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff;transition:border-color .3s,box-shadow .3s,transform .3s}
-.card:hover{border-color:#DEDEE3;box-shadow:0 12px 40px -18px rgba(10,10,10,.18);transform:translateY(-2px)}
+.card{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#FBF7F0;transition:border-color .3s,box-shadow .3s,transform .3s}
+.card:hover{border-color:#D6C6AF;box-shadow:0 12px 40px -18px rgba(59,36,24,.18);transform:translateY(-2px)}
 .card.wide{grid-column:span 2;display:grid;grid-template-columns:1.1fr 1fr}
 .visual{background:var(--soft);padding:28px;display:flex;align-items:center;justify-content:center;height:280px;border-bottom:1px solid var(--line)}
 .card.wide .visual{border-bottom:0;border-right:1px solid var(--line)}
@@ -68,7 +68,7 @@ section{padding:90px 0 10px}
 .metrics span{font-size:.78rem;color:var(--muted)}
 .card ul{list-style:none;display:grid;gap:6px;margin-bottom:20px}
 .card li{font-size:.88rem;color:var(--text);padding-left:16px;position:relative}
-.card li::before{content:"";position:absolute;left:0;top:.68em;width:5px;height:5px;border-radius:50%;background:#C4C4CC}
+.card li::before{content:"";position:absolute;left:0;top:.68em;width:5px;height:5px;border-radius:50%;background:#C9B59F}
 .foot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:12px}
 .tags{display:flex;flex-wrap:wrap;gap:6px}
 .tags span{font-size:.72rem;padding:3px 9px;border-radius:6px;background:var(--soft);color:var(--text);border:1px solid var(--line)}
@@ -90,7 +90,7 @@ svg .mid{font-family:var(--sans);font-size:12px;fill:var(--ink);font-weight:500}
 .msg{max-width:82%;padding:10px 14px;border-radius:14px;font-size:.84rem;opacity:0;transform:translateY(10px);transition:.6s}
 .in .msg{opacity:1;transform:none}
 .msg.me{justify-self:end;background:var(--ink);color:#fff;border-bottom-right-radius:4px}
-.msg.ai{background:#fff;border:1px solid var(--line);border-bottom-left-radius:4px}
+.msg.ai{background:#FBF7F0;border:1px solid var(--line);border-bottom-left-radius:4px}
 .mini{display:grid;gap:6px;margin-top:10px}
 .mini div{display:grid;grid-template-columns:86px 1fr 52px;gap:8px;align-items:center;font-size:.74rem;color:var(--muted)}
 .mini i{height:5px;border-radius:3px;background:var(--navy);display:block}.mini i.a{background:var(--accent)}
@@ -106,7 +106,7 @@ svg .mid{font-family:var(--sans);font-size:12px;fill:var(--ink);font-weight:500}
 .job .when{font-family:var(--mono);font-size:.74rem;color:var(--muted);margin-top:6px}
 .job ul{list-style:none;display:grid;gap:6px}
 .job li{font-size:.92rem;color:var(--text);padding-left:16px;position:relative}
-.job li::before{content:"";position:absolute;left:0;top:.68em;width:5px;height:5px;border-radius:50%;background:#C4C4CC}
+.job li::before{content:"";position:absolute;left:0;top:.68em;width:5px;height:5px;border-radius:50%;background:#C9B59F}
 
 /* skills */
 .skills{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
@@ -173,16 +173,16 @@ footer{padding:0 0 40px;color:var(--muted);font-size:.82rem}
   <div class="visual"><svg viewBox="0 0 520 250" role="img" aria-label="SpendGuard pipeline and 78 percent precision gauge">
         <path class="ink-line draw" style="--len:640" d="M40 60 H480"/>
         <g class="fadein">
-          <circle cx="40" cy="60" r="7" fill="#FFFFFF" stroke="#1F3864" stroke-width="2"/><text x="40" y="34" text-anchor="middle">generate</text>
-          <circle cx="128" cy="60" r="7" fill="#FFFFFF" stroke="#1F3864" stroke-width="2"/><text x="128" y="34" text-anchor="middle">clean</text>
-          <circle cx="216" cy="60" r="7" fill="#FFFFFF" stroke="#1F3864" stroke-width="2"/><text x="216" y="34" text-anchor="middle">features</text>
-          <circle cx="304" cy="60" r="7" fill="#FFFFFF" stroke="#1F3864" stroke-width="2"/><text x="304" y="34" text-anchor="middle">score</text>
-          <circle cx="392" cy="60" r="7" fill="#FFFFFF" stroke="#1F3864" stroke-width="2"/><text x="392" y="34" text-anchor="middle">classify</text>
-          <circle cx="480" cy="60" r="9" fill="#C2410C"/><text x="480" y="34" text-anchor="middle" style="fill:#C2410C">alert</text>
+          <circle cx="40" cy="60" r="7" fill="#FBF7F0" stroke="#6B4226" stroke-width="2"/><text x="40" y="34" text-anchor="middle">generate</text>
+          <circle cx="128" cy="60" r="7" fill="#FBF7F0" stroke="#6B4226" stroke-width="2"/><text x="128" y="34" text-anchor="middle">clean</text>
+          <circle cx="216" cy="60" r="7" fill="#FBF7F0" stroke="#6B4226" stroke-width="2"/><text x="216" y="34" text-anchor="middle">features</text>
+          <circle cx="304" cy="60" r="7" fill="#FBF7F0" stroke="#6B4226" stroke-width="2"/><text x="304" y="34" text-anchor="middle">score</text>
+          <circle cx="392" cy="60" r="7" fill="#FBF7F0" stroke="#6B4226" stroke-width="2"/><text x="392" y="34" text-anchor="middle">classify</text>
+          <circle cx="480" cy="60" r="9" fill="#B5562F"/><text x="480" y="34" text-anchor="middle" style="fill:#B5562F">alert</text>
           <text x="128" y="88" text-anchor="middle">z-score</text><text x="216" y="88" text-anchor="middle">distance</text><text x="304" y="88" text-anchor="middle">weights</text><text x="392" y="88" text-anchor="middle">low/med/high</text>
         </g>
-        <path d="M150 230 A110 110 0 0 1 370 230" fill="none" stroke="#EEF0F3" stroke-width="18" stroke-linecap="round"/>
-        <path style="stroke-dasharray:346;stroke-dashoffset:346;transition:stroke-dashoffset 1.8s cubic-bezier(.6,0,.2,1) .3s" d="M150 230 A110 110 0 0 1 370 230" fill="none" stroke="#1F3864" stroke-width="18" stroke-linecap="round" pathLength="346" data-gauge="78"/>
+        <path d="M150 230 A110 110 0 0 1 370 230" fill="none" stroke="#E9DFCF" stroke-width="18" stroke-linecap="round"/>
+        <path style="stroke-dasharray:346;stroke-dashoffset:346;transition:stroke-dashoffset 1.8s cubic-bezier(.6,0,.2,1) .3s" d="M150 230 A110 110 0 0 1 370 230" fill="none" stroke="#6B4226" stroke-width="18" stroke-linecap="round" pathLength="346" data-gauge="78"/>
         <text x="260" y="212" text-anchor="middle" class="big" id="g1">78%</text>
         <text x="260" y="236" text-anchor="middle">precision · high-risk tier</text>
       </svg></div>
@@ -197,17 +197,17 @@ footer{padding:0 0 40px;color:var(--muted);font-size:.82rem}
 </article>
 <article class="card rv">
   <div class="visual"><svg viewBox="0 0 520 210" role="img" aria-label="Precision rose from 72 to 88 percent">
-        <line x1="120" y1="20" x2="120" y2="170" stroke="#E5E7EB"/>
-        <g stroke="#EEF0F3" stroke-dasharray="3 4"><line x1="220" y1="20" x2="220" y2="170"/><line x1="320" y1="20" x2="320" y2="170"/><line x1="420" y1="20" x2="420" y2="170"/></g>
+        <line x1="120" y1="20" x2="120" y2="170" stroke="#E4D8C6"/>
+        <g stroke="#E9DFCF" stroke-dasharray="3 4"><line x1="220" y1="20" x2="220" y2="170"/><line x1="320" y1="20" x2="320" y2="170"/><line x1="420" y1="20" x2="420" y2="170"/></g>
         <text x="120" y="190" text-anchor="middle">0%</text><text x="220" y="190" text-anchor="middle">25%</text><text x="320" y="190" text-anchor="middle">50%</text><text x="420" y="190" text-anchor="middle">75%</text><text x="520" y="190" text-anchor="end">100%</text>
         <text x="110" y="62" text-anchor="end" class="mid">Baseline</text>
-        <rect class="grow" x="120" y="44" width="288" height="30" fill="#C4C8CF"/>
+        <rect class="grow" x="120" y="44" width="288" height="30" fill="#CDB9A2"/>
         <text x="416" y="64" class="mid">72%</text>
         <text x="110" y="128" text-anchor="end" class="mid">With SMOTE</text>
-        <rect class="grow" style="transition-delay:.35s" x="120" y="110" width="352" height="30" fill="#1F3864"/>
-        <text x="480" y="130" class="mid" style="fill:#C2410C">88%</text>
-        <g class="fadein"><text x="480" y="154" style="fill:#C2410C">+16 pts</text></g>
-        <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#C2410C"/></marker></defs>
+        <rect class="grow" style="transition-delay:.35s" x="120" y="110" width="352" height="30" fill="#6B4226"/>
+        <text x="480" y="130" class="mid" style="fill:#B5562F">88%</text>
+        <g class="fadein"><text x="480" y="154" style="fill:#B5562F">+16 pts</text></g>
+        <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#B5562F"/></marker></defs>
       </svg></div>
   <div class="body">
     <p class="eyebrow">Machine Learning</p>
@@ -220,16 +220,16 @@ footer{padding:0 0 40px;color:var(--muted);font-size:.82rem}
 </article>
 <article class="card rv">
   <div class="visual"><svg viewBox="0 0 520 300" role="img" aria-label="ROC curve with AUC 0.95 and 97 percent accuracy">
-        <rect x="50" y="20" width="250" height="250" fill="none" stroke="#E5E7EB"/>
-        <line x1="50" y1="270" x2="300" y2="20" stroke="#C4C8CF" stroke-dasharray="4 5"/>
-        <path id="rocA" class="fadein" fill="rgba(31,56,100,.09)" d=""/>
+        <rect x="50" y="20" width="250" height="250" fill="none" stroke="#E4D8C6"/>
+        <line x1="50" y1="270" x2="300" y2="20" stroke="#CDB9A2" stroke-dasharray="4 5"/>
+        <path id="rocA" class="fadein" fill="rgba(107,66,38,.10)" d=""/>
         <path id="roc" class="ink-line draw" style="--len:520" d=""/>
         <text x="175" y="292" text-anchor="middle">false positive rate</text>
         <text x="30" y="145" text-anchor="middle" transform="rotate(-90 30 145)">true positive rate</text>
-        <text x="190" y="200" class="fadein" style="fill:#1F3864">AUC = 0.95</text>
+        <text x="190" y="200" class="fadein" style="fill:#6B4226">AUC = 0.95</text>
         <text x="215" y="232" class="fadein">random = 0.50</text>
-        <circle cx="420" cy="120" r="62" fill="none" stroke="#EEF0F3" stroke-width="14"/>
-        <circle cx="420" cy="120" r="62" fill="none" stroke="#C2410C" stroke-width="14" stroke-linecap="round" transform="rotate(-90 420 120)" pathLength="100" style="stroke-dasharray:100;stroke-dashoffset:100;transition:stroke-dashoffset 1.8s cubic-bezier(.6,0,.2,1) .3s" data-ring="97"/>
+        <circle cx="420" cy="120" r="62" fill="none" stroke="#E9DFCF" stroke-width="14"/>
+        <circle cx="420" cy="120" r="62" fill="none" stroke="#B5562F" stroke-width="14" stroke-linecap="round" transform="rotate(-90 420 120)" pathLength="100" style="stroke-dasharray:100;stroke-dashoffset:100;transition:stroke-dashoffset 1.8s cubic-bezier(.6,0,.2,1) .3s" data-ring="97"/>
         <text x="420" y="128" text-anchor="middle" class="big">97%</text>
         <text x="420" y="214" text-anchor="middle">accuracy</text>
       </svg></div>
@@ -265,13 +265,13 @@ footer{padding:0 0 40px;color:var(--muted);font-size:.82rem}
 </article>
 <article class="card rv">
   <div class="visual"><svg viewBox="0 0 520 230" role="img" aria-label="Time to hire indexed from 100 down to 85">
-        <line x1="40" y1="190" x2="500" y2="190" stroke="#E5E7EB"/>
-        <rect class="growy" x="110" y="40" width="110" height="150" fill="#C4C8CF"/>
-        <rect class="growy" style="transition-delay:.3s" x="300" y="62.5" width="110" height="127.5" fill="#1F3864"/>
+        <line x1="40" y1="190" x2="500" y2="190" stroke="#E4D8C6"/>
+        <rect class="growy" x="110" y="40" width="110" height="150" fill="#CDB9A2"/>
+        <rect class="growy" style="transition-delay:.3s" x="300" y="62.5" width="110" height="127.5" fill="#6B4226"/>
         <text x="165" y="30" text-anchor="middle" class="mid">100</text>
-        <text x="355" y="52" text-anchor="middle" class="mid" style="fill:#C2410C">85</text>
+        <text x="355" y="52" text-anchor="middle" class="mid" style="fill:#B5562F">85</text>
         <text x="165" y="210" text-anchor="middle">baseline</text><text x="355" y="210" text-anchor="middle">with dashboards</text>
-        <g class="fadein"><line x1="220" y1="40" x2="300" y2="62" stroke="#C2410C" stroke-dasharray="3 4"/><text x="260" y="38" text-anchor="middle" style="fill:#C2410C">-15%</text></g>
+        <g class="fadein"><line x1="220" y1="40" x2="300" y2="62" stroke="#B5562F" stroke-dasharray="3 4"/><text x="260" y="38" text-anchor="middle" style="fill:#B5562F">-15%</text></g>
       </svg></div>
   <div class="body">
     <p class="eyebrow">Rizzle AI</p>
@@ -295,11 +295,11 @@ footer{padding:0 0 40px;color:var(--muted);font-size:.82rem}
 </article>
 <article class="card rv">
   <div class="visual"><svg viewBox="0 0 520 300" role="img" aria-label="Positioning map of 10 firms with a whitespace area">
-        <line x1="260" y1="20" x2="260" y2="280" stroke="#E5E7EB"/><line x1="30" y1="150" x2="490" y2="150" stroke="#E5E7EB"/>
+        <line x1="260" y1="20" x2="260" y2="280" stroke="#E4D8C6"/><line x1="30" y1="150" x2="490" y2="150" stroke="#E4D8C6"/>
         <text x="260" y="14" text-anchor="middle">enterprise</text><text x="260" y="296" text-anchor="middle">individual learners</text>
         <text x="34" y="142">generic content</text><text x="486" y="142" text-anchor="end">personalised</text>
-        <ellipse class="fadein" cx="392" cy="82" rx="78" ry="48" fill="rgba(217,72,15,.08)" stroke="#C2410C" stroke-dasharray="4 5"/>
-        <text class="fadein" x="392" y="86" text-anchor="middle" style="fill:#C2410C">whitespace</text>
+        <ellipse class="fadein" cx="392" cy="82" rx="78" ry="48" fill="rgba(181,86,47,.10)" stroke="#B5562F" stroke-dasharray="4 5"/>
+        <text class="fadein" x="392" y="86" text-anchor="middle" style="fill:#B5562F">whitespace</text>
         <g id="firms"></g>
       </svg></div>
   <div class="body">
@@ -364,7 +364,7 @@ footer{padding:0 0 40px;color:var(--muted);font-size:.82rem}
       <div><h2>Let's connect</h2><p>sirisankepally02@gmail.com</p></div>
       <div class="btns" style="margin-top:0">
         <a class="btn dark" href="mailto:sirisankepally02@gmail.com">Email me</a>
-        <a class="btn" style="background:#fff" href="https://www.linkedin.com/in/siri-sankepally-b204a7248/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a class="btn" style="background:#FBF7F0" href="https://www.linkedin.com/in/siri-sankepally-b204a7248/" target="_blank" rel="noopener">LinkedIn ↗</a>
       </div>
     </div>
   </section>
@@ -383,18 +383,18 @@ $('#roc').setAttribute('d',d);$('#rocA').setAttribute('d',a+'L300 270Z')})();
 
 // dot matrix: 120 dots = 1,200 articles; 28 state squares, 8 covered
 (function(){const s=$('#dots'),ns='http://www.w3.org/2000/svg';let h='';
-for(let i=0;i<120;i++){const c=i%20,r=Math.floor(i/20);h+=`<circle cx="${14+c*13}" cy="${20+r*13}" r="4.2" fill="#1F3864" style="opacity:0;transition:opacity .4s ${(i*12)}ms" class="dt"/>`}
+for(let i=0;i<120;i++){const c=i%20,r=Math.floor(i/20);h+=`<circle cx="${14+c*13}" cy="${20+r*13}" r="4.2" fill="#6B4226" style="opacity:0;transition:opacity .4s ${(i*12)}ms" class="dt"/>`}
 h+=`<text x="14" y="112">1,200+ articles</text>`;
 const states=[1,4,9,12,15,20,23,26];
-for(let i=0;i<28;i++){const c=i%7,r=Math.floor(i/7),on=states.includes(i);h+=`<rect x="${330+c*26}" y="${12+r*26}" width="20" height="20" rx="3" fill="${on?'#D9480F':'#ECE6DA'}" style="opacity:0;transition:opacity .4s ${600+i*40}ms" class="dt"/>`}
+for(let i=0;i<28;i++){const c=i%7,r=Math.floor(i/7),on=states.includes(i);h+=`<rect x="${330+c*26}" y="${12+r*26}" width="20" height="20" rx="3" fill="${on?'#B5562F':'#E9DFCF'}" style="opacity:0;transition:opacity .4s ${600+i*40}ms" class="dt"/>`}
 h+=`<text x="330" y="134">8 of 28 states covered</text>`;
-for(let i=0;i<75;i++){const c=i%25,r=Math.floor(i/25);h+=`<rect x="${14+c*13}" y="${150+r*12}" width="8" height="9" fill="#B9B3A7" style="opacity:0;transition:opacity .3s ${1200+i*10}ms" class="dt"/>`}
+for(let i=0;i<75;i++){const c=i%25,r=Math.floor(i/25);h+=`<rect x="${14+c*13}" y="${150+r*12}" width="8" height="9" fill="#CDB9A2" style="opacity:0;transition:opacity .3s ${1200+i*10}ms" class="dt"/>`}
 h+=`<text x="14" y="204">75+ policy documents</text>`;
 s.innerHTML=h})();
 
 // positioning map firms (schematic)
 (function(){const pts=[[90,60],[150,90],[120,200],[200,230],[310,210],[350,250],[180,120],[90,250],[320,190],[220,60]];
-$('#firms').innerHTML=pts.map((p,i)=>`<circle cx="${p[0]}" cy="${p[1]}" r="7" fill="#1F3864" opacity=".78" style="transform-box:fill-box;transform-origin:center;transform:scale(0);transition:transform .5s cubic-bezier(.3,1.6,.5,1) ${i*80}ms" class="fm"/>`).join('')})();
+$('#firms').innerHTML=pts.map((p,i)=>`<circle cx="${p[0]}" cy="${p[1]}" r="7" fill="#6B4226" opacity=".78" style="transform-box:fill-box;transform-origin:center;transform:scale(0);transition:transform .5s cubic-bezier(.3,1.6,.5,1) ${i*80}ms" class="fm"/>`).join('')})();
 
 // counters
 function count(el){const t=+el.dataset.c,d=+(el.dataset.d||0),s=el.dataset.s||'',p=el.dataset.p||'';let st;
